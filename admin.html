@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Admin Dashboard</h2>
+
+<h3>Department Seat Capacity</h3>
+<ul>
+    {% for d in departments %}
+        <li><strong>{{ d.name }}</strong> – {{ d.capacity }} seats</li>
+    {% endfor %}
+</ul>
+
+<a href="/allocate">
+    <button>Run Seat Allocation</button>
+</a>
+
+{% endblock %}

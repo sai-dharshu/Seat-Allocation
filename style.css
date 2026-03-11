@@ -1,0 +1,138 @@
+/* ===== General Body Styling ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    margin: 0;
+    padding: 0;
+    color: #333;
+    transition: background 0.5s ease;
+}
+
+/* ===== Container Styling ===== */
+.container {
+    max-width: 950px;
+    margin: 30px auto;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 40px 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+}
+
+/* ===== Headings ===== */
+h1, h2 {
+    text-align: center;
+    color: #2c3e50;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin-top: 25px;
+}
+
+/* ===== Input Fields ===== */
+input[type="text"], input[type="number"], input[type="date"], select {
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+select:focus {
+    border-color: #ff7e5f;
+    box-shadow: 0 0 8px rgba(255,126,95,0.4);
+    outline: none;
+}
+
+/* ===== Buttons ===== */
+button, input[type="submit"] {
+    background: linear-gradient(135deg, #ff7e5f 0%, #feb47b 100%);
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    font-size: 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover, input[type="submit"]:hover {
+    background: linear-gradient(135deg, #feb47b 0%, #ff7e5f 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* ===== Section Boxes ===== */
+.section {
+    margin-bottom: 35px;
+}
+
+/* ===== Cutoff Marks ===== */
+.cutoff {
+    font-weight: bold;
+    color: #e74c3c;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+/* ===== Seat Allocation Dashboard ===== */
+.seat-dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.seat-card {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    color: white;
+    padding: 25px 15px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    font-weight: bold;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: default;
+}
+
+.seat-card:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
+
+/* ===== Allotment / Waitlist / Not Allotted Styling ===== */
+.allotted {
+    background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%) !important;
+    color: #fff;
+}
+
+.waitlisted {
+    background: linear-gradient(135deg, #f39c12 0%, #f1c40f 100%) !important;
+    color: #fff;
+}
+
+.not-allotted {
+    background: linear-gradient(135deg, #c0392b 0%, #e74c3c 100%) !important;
+    color: #fff;
+}
+
+/* ===== Smooth Animations ===== */
+* {
+    transition: all 0.3s ease;
+}

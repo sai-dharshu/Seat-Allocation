@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Student Dashboard</h2>
+
+<form method="post" action="/submit">
+
+    <label>Name</label>
+    <input type="text" name="name" required>
+
+    <label>Date of Birth</label>
+    <input type="date" name="dob" required>
+
+    <label>Cutoff Score</label>
+    <input type="number" name="cutoff" required>
+
+    <label>Department Preferences</label>
+    <div class="checkbox-group">
+        <label><input type="checkbox" name="preferences" value="CSE"> CSE</label>
+        <label><input type="checkbox" name="preferences" value="IT"> IT</label>
+        <label><input type="checkbox" name="preferences" value="ECE"> ECE</label>
+        <label><input type="checkbox" name="preferences" value="EEE"> EEE</label>
+        <label><input type="checkbox" name="preferences" value="MECH"> MECH</label>
+    </div>
+
+    <button type="submit">Submit Application</button>
+
+</form>
+
+<br>
+<a href="/admin">Go to Admin Panel</a>
+
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Seat Allotment Results</h2>
+
+{% if result %}
+    {% for student, dept in result.items() %}
+        <div class="result-box">
+            🎓 <strong>{{ student }}</strong> ➝ <strong>{{ dept }}</strong>
+        </div>
+    {% endfor %}
+{% else %}
+    <p>No allocation done yet.</p>
+{% endif %}
+
+<br>
+<a href="/">Back to Student Dashboard</a>
+
+{% endblock %}
